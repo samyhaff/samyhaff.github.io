@@ -15,7 +15,7 @@ comment = false
 
 ## 📖 Currently reading
 
-* **Solaris**, Stanisław Lem
+**Republic**, Plato
 
 ## Read so far
 
@@ -51,6 +51,7 @@ comment = false
 * **The Name of the Wind**, Patrick Rothfuss
 * **The Wise Man's Fear**, Patrick Rothfuss
 * **The Dispossessed**, Ursula K. Le Guin
+* **Solaris**, Stanisław Lem
 
 ### Non fiction
 
