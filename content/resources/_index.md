@@ -23,6 +23,7 @@ A curated list of resources related to Artificial Intelligence (AI), Natural Lan
 * [Sebastian Rashka's blog](https://sebastianraschka.com/blog/index.html)
 * [Neel Nanda's blog](https://www.neelnanda.io/)
 * [AI by Hand](https://www.byhand.ai/)
+* [Goodfire](https://www.goodfire.com/research)
 
 ## Social Media
 
