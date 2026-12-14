@@ -118,6 +118,35 @@ Entity linking is a key component of many downstream NLP systems, yet existing a
 
 ## Preprints
 
+**How Does Context Reach the Decision? A Mechanistic Analysis of LLM-based Entity Disambiguation** \
+**Samy Haffoudhi** \
+*arXiv:2612.18440, 2026* \
+[preprint](https://arxiv.org/abs/2612.18440)
+
+<details>
+<summary><span>Abstract</span></summary>
+
+LLM rerankers are the state of the art for entity disambiguation (ED), but how they weigh a mention's context against prior knowledge of which entity a name usually denotes is unknown. Using causal interventions on pointwise LLM rerankers, we find that these two cues enter the model separately. The candidate entity's title and description read the context, while the title reads the mention, whose representation already encodes a prior over entities. Both signals are then merged onto a shared direction that determines the score. This overall pattern of information flow recurs across six models and explains the rerankers' errors where the context fails to rule out a more popular entity. Removing the mention's influence fixes many such errors but hurts where the popular reading is correct, because the model's internal prior is weaker than Wikipedia link statistics, yet over-weighted relative to the context. Reweighting it with link counts, without retraining, avoids this trade-off and improves accuracy across benchmarks and models. ED fine-tuning, we find, gains mainly in the mention route. The decision forms well before the final layer, so an early linear readout yields a faster scorer.
+
+</details>
+
+<details>
+<summary><span>BibTeX</span></summary>
+
+```bibtex
+@misc{haffoudhi2026context,
+  title         = {How Does Context Reach the Decision? A Mechanistic Analysis of {LLM}-based Entity Disambiguation},
+  author        = {Haffoudhi, Samy},
+  year          = {2026},
+  eprint        = {2612.18440},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2612.18440}
+}
+```
+
+</details>
+
 **Retrieval-Constrained Decoding Reveals Underestimated Parametric Knowledge in Language Models** \
 Rajaa El Hamdani, **Samy Haffoudhi**, Nils Holzenberger, Fabian M. Suchanek, Thomas Bonald, Fragkiskos D. Malliaros \
 *arXiv:2509.23417, 2025* \

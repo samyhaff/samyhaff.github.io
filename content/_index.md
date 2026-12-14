@@ -12,6 +12,7 @@ Feel free to reach out for possible collaborations or questions regarding my res
 
 ## News
 
+* **December 2026** — 📝 My new preprint, [How Does Context Reach the Decision?](/publications), is out on [arXiv](https://arxiv.org/abs/2612.18440).
 * **November 2026** — 🎉 [When Does Reasoning Help Entity Disambiguation?](/publications) accepted to Findings of EACL 2027.
 * **October 2026**— 🎤 Presented [LELA](/publications) at ISWC 2026 in Bari.
 * **September 2026** — ✈️ Starting a 3-month research visit at the [Sapienza NLP group](https://nlp.uniroma1.it/), Sapienza University of Rome (September–November).
