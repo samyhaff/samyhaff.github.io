@@ -2,7 +2,7 @@
 template = 'home.html'
 +++
 
-I'm Samy Haffoudhi, a second-year Ph.D. student at Télécom Paris, Institut Polytechnique de Paris , in the [DIG](https://dig.telecom-paris.fr/) team, supervised by [Fabian M. Suchanek](https://suchanek.name/) and [Nils Holzenberger](https://perso.telecom-paristech.fr/holzenberger).
+I'm Samy Haffoudhi, a second-year Ph.D. student at Télécom Paris, Institut Polytechnique de Paris, in the [DIG](https://dig.telecom-paris.fr/) team, supervised by [Fabian M. Suchanek](https://suchanek.name/) and [Nils Holzenberger](https://perso.telecom-paristech.fr/holzenberger).
 
 I graduated from Centrale Nantes in 2024 and hold a master's degree in Computer Science from the Technical University of Denmark (DTU).
 
