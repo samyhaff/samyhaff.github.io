@@ -15,7 +15,7 @@ comment = false
 
 ## 📖 Currently reading
 
-**Republic**, Plato
+* **The Brothers Karamazov**, Fyodor Dostoevsky
 
 ## Read so far
 
@@ -67,3 +67,4 @@ comment = false
 * **A t-on besoin d'un chef?**, Mehdi Moussaïd
 * **The Selfish Gene**, Richard Dawkins
 * **Meditations**, Marcus Aurelius
+* **Republic**, Plato
