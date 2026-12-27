@@ -24,6 +24,7 @@ A curated list of resources related to Artificial Intelligence (AI), Natural Lan
 * [Neel Nanda's blog](https://www.neelnanda.io/)
 * [AI by Hand](https://www.byhand.ai/)
 * [Goodfire](https://www.goodfire.com/research)
+* [Exploring Language Models](https://newsletter.maartengrootendorst.com/)
 
 ## Social Media
 
